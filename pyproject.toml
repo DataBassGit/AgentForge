@@ -41,6 +41,7 @@ dependencies = [
     "ruamel.yaml",
     "requests",
     "xmltodict",
+    "pillow"
 ]
 
 [project.urls]
